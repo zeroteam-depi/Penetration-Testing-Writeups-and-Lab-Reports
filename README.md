@@ -32,6 +32,7 @@ Every lab report is documented with:
 | **[Internal](TryHackMe%20(THM)/Internal)** | TryHackMe | Linux | Hard | WordPress 404.php Shell, Docker Pivoting, Jenkins Groovy RCE | [EN](TryHackMe%20(THM)/Internal/README.md) | [AR](TryHackMe%20(THM)/Internal/README_AR.md) |
 | **[Overpass 2: Hacked](TryHackMe%20(THM)/Overpass2_Hacked)** | TryHackMe | Linux | Medium | PCAP Forensics (Wireshark), Hash Cracking, Go Backdoor Reversing, SUID | [EN](TryHackMe%20(THM)/Overpass2_Hacked/README.md) | [AR](TryHackMe%20(THM)/Overpass2_Hacked/README_AR.md) |
 | **[Relevant](TryHackMe%20(THM)/Relevant)** | TryHackMe | Windows | Medium | Writable Anonymous SMB Share, IIS Web Mapping, PrintSpoofer Token Impersonation | [EN](TryHackMe%20(THM)/Relevant/README.md) | [AR](TryHackMe%20(THM)/Relevant/README_AR.md) |
+| **[Recruit](TryHackMe%20(THM)/Recruit)** | TryHackMe | Linux | Medium | Leaked Mail Log, LFI via PHP Wrapper (`file://`), UNION-Based SQL Injection | [EN](TryHackMe%20(THM)/Recruit/README.md) | [AR](TryHackMe%20(THM)/Recruit/README_AR.md) |
 | **[VulnNet: DotPy](TryHackMe%20(THM)/VulnNet_DotPy)** | TryHackMe | Linux | Medium | Werkzeug Flask SSTI (Jinja2), Sudo `pip3 install`, Module Hijacking | [EN](TryHackMe%20(THM)/VulnNet_DotPy/README.md) | [AR](TryHackMe%20(THM)/VulnNet_DotPy/README_AR.md) |
 | **[Wreath](TryHackMe%20(THM)/Wreath)** | TryHackMe | Multi-Host | Hard | Multi-hop Chisel Pivoting, Webmin RCE (`CVE-2019-15107`), GitStack, Mimikatz | [EN](TryHackMe%20(THM)/Wreath/README.md) | [AR](TryHackMe%20(THM)/Wreath/README_AR.md) |
 | **[Basic Pentesting 1](VulnHub%20VMs/Basic_Pentesting_1)** | VulnHub | Linux | Easy | ProFTPD 1.3.5 mod_copy RCE (`CVE-2015-3306`), WordPress | [EN](VulnHub%20VMs/Basic_Pentesting_1/README.md) | [AR](VulnHub%20VMs/Basic_Pentesting_1/README_AR.md) |
@@ -64,6 +65,7 @@ Every lab report is documented with:
 │   ├── Internal/                   # WordPress, Docker & Jenkins Pivoting
 │   ├── Overpass2_Hacked/           # PCAP Forensics & Go Backdoor Reversing
 │   ├── Relevant/                   # Anonymous SMB & PrintSpoofer Token Escalation
+│   ├── Recruit/                    # LFI (file:// wrapper) & Candidate Search UNION SQLi
 │   ├── VulnNet_DotPy/              # Werkzeug Jinja2 SSTI & Sudo Pip PrivEsc
 │   └── Wreath/                     # 3-Host Enterprise Network Pivoting Chain
 ├── VulnHub VMs/
