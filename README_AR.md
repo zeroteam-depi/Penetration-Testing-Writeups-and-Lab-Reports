@@ -1,4 +1,8 @@
 # 🛡️ مستودع تقارير اختبار الاختراق والأمن السيبراني (Penetration Testing Portfolio)
+### *فريق [ZeroTeam (`zeroteam-depi`)](https://github.com/zeroteam-depi) — مبادرة رواد مصر الرقمية (DEPI)*
+
+[![Team: ZeroTeam](https://img.shields.io/badge/Team-ZeroTeam-100000.svg?logo=github)](https://github.com/zeroteam-depi)
+[![DEPI](https://img.shields.io/badge/DEPI-Cohort%202026--2027-0ea5e9.svg)](https://github.com/zeroteam-depi)
 
 [![Platform: TryHackMe](https://img.shields.io/badge/Platform-TryHackMe-red.svg)](https://tryhackme.com)
 [![Platform: VulnHub](https://img.shields.io/badge/Platform-VulnHub-blue.svg)](https://www.vulnhub.com)
@@ -69,9 +73,9 @@
 
 ---
 
-## 👥 أصحاب العمل والمؤلفون
+## 👥 فريق العمل — ZeroTeam (`zeroteam-depi`)
 
-* **محمد هشام محمد**
+* **محمد هشام محمد** *(قائد الفريق — Team Leader)*
 * **محمد ابراهيم محمد**
 * **محمد السيد محمد**
 * **ابراهيم هشام عوض**
